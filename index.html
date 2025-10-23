@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saja Index Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .five-stop-gradient {
+            background-image: url('src/background.png');
+            background-color: #ff6289;
+            background-size: cover;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            /* Width: 400px, Height: Auto-scaled */
+            background-position: top center;
+        }
+
+        @keyframes smooth-flicker {
+            0% {
+                opacity: 1;
+                filter: brightness(100%);
+            }
+
+            5% {
+                opacity: 0.95;
+                filter: brightness(95%);
+            }
+
+            10% {
+                opacity: 1;
+                filter: brightness(100%);
+            }
+
+            20% {
+                opacity: 0.9;
+                filter: brightness(90%);
+            }
+
+            30% {
+                opacity: 1;
+                filter: brightness(100%);
+            }
+
+            50% {
+                opacity: 0.92;
+                filter: brightness(92%);
+            }
+
+            55% {
+                opacity: 1;
+                filter: brightness(100%);
+            }
+
+            70% {
+                opacity: 0.97;
+                filter: brightness(97%);
+            }
+
+            85% {
+                opacity: 0.85;
+                filter: brightness(85%);
+            }
+
+            100% {
+                opacity: 1;
+                filter: brightness(100%);
+            }
+        }
+
+        .animate-smooth-flicker {
+            animation: smooth-flicker 1.5s infinite linear;
+            /* Faster, linear timing */
+        }
+
+        @keyframes pulse-effect {
+            0% {
+                transform: scale(1);
+                filter: brightness(100%);
+                opacity: 0.9;
+            }
+
+            50% {
+                /* Scale up slightly (1.05 = 5% larger) */
+                transform: scale(1.05);
+                /* Increase brightness for a subtle glow */
+                filter: brightness(120%);
+                opacity: 1;
+            }
+
+            100% {
+                transform: scale(1);
+                filter: brightness(100%);
+                opacity: 0.9;
+            }
+        }
+
+        .animate-pulse-custom {
+            animation: pulse-effect 2s infinite ease-in-out;
+        }
+    </style>
+</head>
+
+<body class="five-stop-gradient font-sans">
+
+    <main class="max-w-7xl mx-auto py-6 sm:px-6 lg:px-8">
+
+        <div class="px-4 py-6 sm:px-0">
+            <div class="h-screen flex items-center justify-center" id="section-top">
+                <audio id="audio-1" src="src/sodapop.mp3" preload="auto" loop muted></audio>
+                <div class="p-8 text-center flex flex-col text-2xl items-center  justify-center">
+                    <img src="src/saja_logo.png" class="mt-4 animate-pulse-custom h-auto" alt="" srcset="">
+                    <img src="src/invites_you.png" class="w-1/2 mb-8 animate-smooth-flicker" alt="" srcset="">
+                    <img src="src/saja.png" class="animate-pulse-custom" srcset="">
+                </div>
+            </div>
+
+            <section class="bg-white py-12">
+                <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                    <h2 class="text-3xl font-bold mb-4 text-gray-900 border-b pb-2">Party Details</h2>
+                    <div class="flex flex-col md:flex-row md:space-x-8">
+
+                        <div class="w-full md:w-1/2 mb-8 md:mb-0 p-6 bg-white">
+
+
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <h3 class="text-xl font-semibold text-indigo-600 mb-1">Time of Event ⏰</h3>
+                                    <p class="text-gray-700">Saturday, October 26th</p>
+                                    <p class="text-gray-900 font-bold">7:00 PM - 11:00 PM</p>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-semibold text-indigo-600 mb-1">Dress Code 👔</h3>
+                                    <p class="text-gray-900 font-bold">Black Tie Optional</p>
+                                    <p class="text-gray-700">Formal attire requested.</p>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="w-full md:w-1/2 p-6 bg-white">
+
+                            <div class="w-full">
+
+                                <div class="w-full mb-4">
+                                    <h3 class="text-xl font-semibold text-indigo-600 mb-1">Venue Address 📍</h3>
+                                    <p class="not-italic text-gray-700">
+                                        Villa Doroteo Banayad, Mendez, Cavite Pin Loc. Villa Doroteo
+                                    </p>
+                                </div>
+                                <div class="mapouter">
+                                    <div class="gmap_canvas w-full h-64">
+                                        <iframe class="w-full h-64" allowfullscreen="" loading="lazy"
+                                            referrerpolicy="no-referrer-when-downgrade"
+                                            src="https://www.google.com/maps/embed/v1/place?q=4WJ8%2BGCC%20Villa%20Doroteo%20Banayad%2C%20Mendez%2C%20Cavite%20(Pin%20Loc.%20Villa%20Doroteo&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"></iframe>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-6">
+                    <img src="src/irie1.png" class="animate-pulse-custom">
+                </div>
+                <div class="p-6">
+                    <img src="src/irie1.png" class="animate-pulse-custom">
+                </div>
+                <div class="p-6">
+                    <img src="src/irie1.png" class="animate-pulse-custom">
+                </div>
+
+            </div>
+        </div>
+    </main>
+</body>
+<script>
+    // 1. Get the elements
+    const audio1 = document.getElementById('audio-1');
+    const sectionTop = document.getElementById('section-top');
+    const sectionBottom = document.getElementById('section-bottom');
+
+    // A function to handle the media playback state
+    function updateMediaState(entries) {
+        entries.forEach(entry => {
+            const targetId = entry.target.id;
+
+            if (entry.isIntersecting) {
+                // ELEMENT IS VISIBLE
+                if (targetId === 'section-top') {
+                    audio1.play().catch(e => console.log("Audio 1 playback failed:", e));
+                    ; // Play music 1
+                } else if (targetId === 'section-bottom') {
+                }
+            } else {
+                // ELEMENT IS NOT VISIBLE (Optional: Stop music when it leaves the screen)
+                // Note: We only stop the music when the *other* section becomes visible to avoid double stopping.
+            }
+        });
+    }
+
+    // 2. Setup the Intersection Observer
+    const options = {
+        // 50% of the element must be visible for the callback to fire
+        rootMargin: '0px',
+        threshold: 0.5
+    };
+
+    const observer = new IntersectionObserver(updateMediaState, options);
+
+    // 3. Start observing both sections
+    observer.observe(sectionTop);
+    observer.observe(sectionBottom);
+
+
+    // IMPORTANT NOTE ON AUTOPLAY:
+    // Browsers prevent audio/video from playing automatically before a user interacts
+    // with the page (e.g., clicking a button). The user must initiate the first playback
+    // action, often referred to as a "click-to-play" policy. The .catch() handles this.
+</script>
+
+</html>
