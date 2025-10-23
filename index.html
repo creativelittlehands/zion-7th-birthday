@@ -6,7 +6,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Zion's 7th Birthday</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Story+Script&display=swap" rel="stylesheet">
     <style>
+        body {
+            font-family: "Story Script", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
         .five-stop-gradient {
             background-image: url('src/background.png');
             background-color: #ff6289;
@@ -102,48 +111,48 @@
     </style>
 </head>
 
-<body class="five-stop-gradient font-sans" class="overflow-hidden">
+<body class="five-stop-gradient">
     <main class="max-w-7xl mx-auto py-6 sm:px-6 lg:px-8">
         <div class="px-4 py-6 sm:px-0">
-            <div class="h-screen flex items-center justify-center" id="section-top">
-                <audio id="audio-1" src="src/sodapop.mp3" preload="auto" loop></audio>
-                <div class="p-8 text-center flex flex-col text-2xl items-center  justify-center">
-                    <img src="src/saja_logo.png" class="mt-4 animate-pulse-custom h-auto" alt="" srcset="">
-                    <img src="src/invites_you.png" class="w-1/2 mb-8 animate-smooth-flicker" alt="" srcset="">
-                    <img src="src/saja.png" class="animate-pulse-custom" srcset="">
+            <div class="flex items-center justify-center" id="section-top">
+                <audio id="audio-1" src="src/sodapop.mp3" preload="auto" loop muted></audio>
+                <div class="p-8 text-center flex flex-col text-2xl justify-center items-center  justify-center">
+                    <img src="src/saja_logo.png" class="md:w-1/2 mt-4 animate-pulse-custom h-auto" alt="" srcset="">
+                    <img src="src/invites_you.png" class="w-2/3 md:w-1/3 animate-smooth-flicker" alt="" srcset="">
+                    <img src="src/saja.png" class="md:w-1/2 animate-pulse-custom" srcset="">
                 </div>
             </div>
-            <div class="h-screen flex items-center justify-center my-24 py-12">
-                <div class="w-full md:w-1/2 my-12 py-12">
+            <div class="h-full md:h-auto lg:h-auto flex items-center justify-center click-panel">
+                <div class="w-full md:w-1/3">
                     <img src="src/7th birthday.png" alt="" class="w-full animate-pulse-custom">
                 </div>
             </div>
 
 
-            <section class="bg-white/50 py-12">
+            <section class="bg-white/75 py-12">
                 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
-                    <h2 class="text-3xl font-bold mb-4 text-gray-900 border-b pb-2">Party Details</h2>
-                    <div class="flex flex-col md:flex-row">
-                        <div class="flex flex-col md:flex-row w-full md:w-2/3 h-screen">
+                    <h2 class="h-full md:h-auto text-6xl font-bold mb-4 border-b pb-4 text-center">Party
+                        Details</h2>
+                    <div class="flex flex-col md:flex-row click-panel">
+                        <div class="flex flex-col md:flex-row w-full md:w-2/3">
                             <div class="w-full mx-auto p-6 flex flex-col items-center">
-                                <img src="src/1.png" class="w-40">
-                                <h3 class="text-xl font-semibold text-indigo-600 mb-1">Time of Event</h3>
-                                <p class="text-gray-700">Saturday, October 26th</p>
-                                <p class="text-gray-900 font-bold">7:00 PM - 11:00 PM</p>
+                                <img src="src/taygir.png" class="w-40 animate-pulse-custom">
+                                <h3 class="text-2xl font-semibold text-indigo-600 mb-1 animate-smooth-flicker">Time of Event</h3>
+                                <p class="text-gray-700 text-center text-xl font-bold">Saturday, November 8, 2025</br>1:00 PM onwards</p>
+                                <p class="text-gray-600 text-center font-bold text-lg animate-pulse-custom">We encourage all guest to arrive early at the venue before the event.</p>
                             </div>
 
                             <div class="w-full mx-auto p-6 flex flex-col items-center">
-                                <img src="src/2.png" class="w-40">
-                                <h3 class="text-xl font-semibold text-indigo-600 mb-1">Time of Event</h3>
-                                <p class="text-gray-700">Saturday, October 26th</p>
-                                <p class="text-gray-900 font-bold">7:00 PM - 11:00 PM</p>
+                                <img src="src/berd.png" class="w-40 animate-pulse-custom">
+                                <h3 class="text-2xl font-semibold text-indigo-600 mb-1">Dress Code</h3>
+                                <p class="text-gray-700 text-center text-xl"><b>Get ready for a fun-filled day!</b> Our primary dress code is casual and comfortable, any <b class="text-indigo-400">pastel color</b> will do. Wear what make you feel great, so you can run and jump with ease during the <b>games</b> and <b>activities.</b></p>
                             </div>
                         </div>
-                        <div class="w-full md:w-1/3 p-6 h-screen">
+                        <div class="w-full md:w-1/3 p-6">
                             <div class="w-full">
-                                <div class="w-full mx-auto flex flex-col items-center">
-                                    <img src="src/3.png" class="w-40">
+                                <div class="w-full mx-auto flex flex-col items-center click-panel">
+                                    <img src="src/sadya.png" class="w-40 animate-pulse-custom">
                                     <h3 class="text-xl font-semibold text-indigo-600 mb-1">Venue Address</h3>
                                 </div>
                                 <div class="mapouter">
@@ -154,7 +163,7 @@
                                     </div>
                                 </div>
 
-                                <p class="not-italic text-gray-700 font-bold">
+                                <p class="not-italic text-gray-700 text-1xl font-bold">
                                     Villa Doroteo Banayad, Mendez, Cavite Pin Loc. Villa Doroteo
                                 </p>
                             </div>
@@ -164,20 +173,20 @@
                 </div>
             </section>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div class="p-6 h-screen">
-                    <img src="src/irie1.png" class="animate-pulse-custom">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 h-full md:h-screen lg:h-auto">
+                <div class="p-6">
+                    <img src="src/irie1.png" class="animate-pulse-custom click-panel">
                 </div>
-                <div class="p-6 h-screen">
-                    <img src="src/irie1.png" class="animate-pulse-custom">
+                <div class="p-6">
+                    <img src="src/irie1.png" class="animate-pulse-custom click-panel">
                 </div>
-                <div class="p-6 h-screen">
-                    <img src="src/irie1.png" class="animate-pulse-custom">
+                <div class="p-6">
+                    <img src="src/irie1.png" class="animate-pulse-custom click-panel">
                 </div>
 
             </div>
 
-            <button id="scrollButton" class="animate-pulse-custom fixed bottom-4 left-1/2 -translate-x-1/2 bg-indigo-600 text-white p-4 rounded-full shadow-lg 
+            <button id="scrollButton" class="fixed bottom-4 right-4 bg-indigo-600 text-white p-4 rounded-full shadow-lg 
                hover:bg-indigo-700 transition-colors focus:outline-none z-50">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
                     stroke="currentColor">
@@ -231,7 +240,7 @@
 
     document.addEventListener('DOMContentLoaded', function () {
         const button = document.getElementById('scrollButton');
-        const sections = Array.from(document.querySelectorAll('.h-screen'));
+        const sections = Array.from(document.querySelectorAll('.click-panel'));
 
         button.addEventListener('click', function () {
             // Find the first section whose top edge is currently below the middle of the viewport
